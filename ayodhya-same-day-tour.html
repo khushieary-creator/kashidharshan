@@ -714,7 +714,7 @@ form?.addEventListener('submit',(e)=>{
       dates: dateVal,
       budget: budgetVal,
       message: msgVal,
-      subject: "New Same Day Tour Enquiry from Ayodhya Dharshan Website"
+      subject: "New Same Day Tour Enquiry from Kashi Dharshan Website"
     })
   })
   .then(response => response.json())
@@ -728,7 +728,7 @@ form?.addEventListener('submit',(e)=>{
       const travellersEnc = encodeURIComponent(peopleVal || '1-2');
       const datesEnc = encodeURIComponent(dateVal || 'Not Specified');
       
-      window.location.href = `thankyou.html?name=${nameEnc}&phone=${phoneEnc}&city=${cityEnc}&people=${travellersEnc}&dates=${datesEnc}`;
+      window.location.href = `thankyou?name=${nameEnc}&phone=${phoneEnc}&city=${cityEnc}&people=${travellersEnc}&dates=${datesEnc}`;
     } else {
       alert("Something went wrong. Please try again.");
       submitButton.disabled = false;
