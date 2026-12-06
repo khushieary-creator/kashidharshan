@@ -68,39 +68,6 @@
   }
   </script>
 
-
-
-
-<script>
-document.addEventListener('DOMContentLoaded', function() {
-  document.querySelectorAll('form').forEach(function(form) {
-    form.addEventListener('submit', function(e) {
-      e.preventDefault();
-      var nameInput = this.querySelector('[name="name"]') || this.querySelector('[name="fullname"]') || this.querySelector('#name') || {};
-      var phoneInput = this.querySelector('[name="phone"]') || this.querySelector('[name="mobile"]') || this.querySelector('#phone') || {};
-      var dateInput = this.querySelector('[name="date"]') || this.querySelector('[name="travel_date"]') || this.querySelector('#date') || {};
-      
-      var name = nameInput.value || 'Guest';
-      var phone = phoneInput.value || '';
-      var date = dateInput.value || 'Upcoming';
-      var pkg = (document.title.split('|')[0] || 'Tour Package').trim();
-      
-      if (!phone || phone.length < 8) {
-        alert('Please enter a valid mobile number so we can send your itinerary & quote!');
-        return false;
-      }
-      
-      var waText = "Hi Kashi Dharshan! New Inquiry:\nPackage: " + pkg + "\nName: " + name + "\nPhone: " + phone + "\nTravel Date: " + date;
-      var waUrl = "https://wa.me/917011960307?text=" + encodeURIComponent(waText);
-      
-      window.open(waUrl, '_blank');
-      window.location.href = "thankyou";
-      return false;
-    });
-  });
-});
-</script>
-
 <script>
 function submitYatraFormToWhatsApp(e,pkg){
   if(window.submitYatraFormToWhatsApp && window.submitYatraFormToWhatsApp !== submitYatraFormToWhatsApp){
@@ -123,6 +90,30 @@ function submitYatraFormToWhatsApp(e,pkg){
   return false;
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.kashidharshan.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Contact & Booking",
+      "item": "https://www.kashidharshan.com/contact"
+    }
+  ]
+}
+</script>
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Contact Kashi Dharshan | Book Kashi &amp; Ayodhya Yatra">
+<meta name="twitter:description" content="Enquire & book Kashi (Varanasi), Ayodhya & Prayagraj tour packages. Call or WhatsApp +91 70119 60307 for instant custom itineraries & 24×7 yatra support.">
+<meta name="twitter:image" content="https://www.kashidharshan.com/assets/reviews/ayodhya-night.jpg">
 </head>
 <body>
 

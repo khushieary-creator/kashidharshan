@@ -231,39 +231,6 @@
 }
 </script>
 
-
-
-
-<script>
-document.addEventListener('DOMContentLoaded', function() {
-  document.querySelectorAll('form').forEach(function(form) {
-    form.addEventListener('submit', function(e) {
-      e.preventDefault();
-      var nameInput = this.querySelector('[name="name"]') || this.querySelector('[name="fullname"]') || this.querySelector('#name') || {};
-      var phoneInput = this.querySelector('[name="phone"]') || this.querySelector('[name="mobile"]') || this.querySelector('#phone') || {};
-      var dateInput = this.querySelector('[name="date"]') || this.querySelector('[name="travel_date"]') || this.querySelector('#date') || {};
-      
-      var name = nameInput.value || 'Guest';
-      var phone = phoneInput.value || '';
-      var date = dateInput.value || 'Upcoming';
-      var pkg = (document.title.split('|')[0] || 'Tour Package').trim();
-      
-      if (!phone || phone.length < 8) {
-        alert('Please enter a valid mobile number so we can send your itinerary & quote!');
-        return false;
-      }
-      
-      var waText = "Hi Kashi Dharshan! New Inquiry:\nPackage: " + pkg + "\nName: " + name + "\nPhone: " + phone + "\nTravel Date: " + date;
-      var waUrl = "https://wa.me/917011960307?text=" + encodeURIComponent(waText);
-      
-      window.open(waUrl, '_blank');
-      window.location.href = "thankyou";
-      return false;
-    });
-  });
-});
-</script>
-
 <meta name="geo.region" content="IN-UP">
 <meta name="geo.placename" content="Varanasi">
 <meta name="geo.position" content="25.3109;83.0107">
@@ -290,6 +257,10 @@ function submitYatraFormToWhatsApp(e,pkg){
   return false;
 }
 </script>
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ayodhya Prayagraj Tour Package 2026: Ram Mandir & Sangam">
+<meta name="twitter:description" content="Book Ayodhya Prayagraj Tour Package 2026. Includes Ram Mandir VIP darshan, Triveni Sangam holy bath boat ride, hotel stays & private AC cab transfers.">
+<meta name="twitter:image" content="https://www.kashidharshan.com/assets/reviews/ayodhya-night.jpg">
 </head>
 <body>
 
@@ -408,7 +379,7 @@ function submitYatraFormToWhatsApp(e,pkg){
 
     <!-- Image Feature Section -->
     <div class="reveal" style="margin-top:50px; text-align:center;">
-      <img src="assets/destinations/triveni-sangam.webp" alt="Ayodhya Prayagraj Tour Package with Ram Mandir and Triveni Sangam." style="width:100%; max-height:480px; object-fit:cover; border-radius:var(--r-lg); box-shadow:0 8px 30px rgba(0,0,0,0.12);" loading="lazy" decoding="async">
+      <img width="800" height="600" src="assets/destinations/triveni-sangam.webp" alt="Ayodhya Prayagraj Tour Package with Ram Mandir and Triveni Sangam." style="width:100%; max-height:480px; object-fit:cover; border-radius:var(--r-lg); box-shadow:0 8px 30px rgba(0,0,0,0.12);" loading="lazy" decoding="async">
     </div>
   </div>
 </section>

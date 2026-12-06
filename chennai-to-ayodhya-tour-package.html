@@ -225,39 +225,6 @@
   <!-- Google AdSense -->
   <script>window.addEventListener("load",function(){setTimeout(function(){var s=document.createElement("script");s.async=true;s.crossOrigin="anonymous";s.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7513283731802791";document.head.appendChild(s);},1500);});</script>
 
-
-
-
-<script>
-document.addEventListener('DOMContentLoaded', function() {
-  document.querySelectorAll('form').forEach(function(form) {
-    form.addEventListener('submit', function(e) {
-      e.preventDefault();
-      var nameInput = this.querySelector('[name="name"]') || this.querySelector('[name="fullname"]') || this.querySelector('#name') || {};
-      var phoneInput = this.querySelector('[name="phone"]') || this.querySelector('[name="mobile"]') || this.querySelector('#phone') || {};
-      var dateInput = this.querySelector('[name="date"]') || this.querySelector('[name="travel_date"]') || this.querySelector('#date') || {};
-      
-      var name = nameInput.value || 'Guest';
-      var phone = phoneInput.value || '';
-      var date = dateInput.value || 'Upcoming';
-      var pkg = (document.title.split('|')[0] || 'Tour Package').trim();
-      
-      if (!phone || phone.length < 8) {
-        alert('Please enter a valid mobile number so we can send your itinerary & quote!');
-        return false;
-      }
-      
-      var waText = "Hi Kashi Dharshan! New Inquiry:\nPackage: " + pkg + "\nName: " + name + "\nPhone: " + phone + "\nTravel Date: " + date;
-      var waUrl = "https://wa.me/917011960307?text=" + encodeURIComponent(waText);
-      
-      window.open(waUrl, '_blank');
-      window.location.href = "thankyou";
-      return false;
-    });
-  });
-});
-</script>
-
 <meta name="geo.region" content="IN-UP">
 <meta name="geo.placename" content="Varanasi">
 <meta name="geo.position" content="25.3109;83.0107">
@@ -284,6 +251,10 @@ function submitYatraFormToWhatsApp(e,pkg){
   return false;
 }
 </script>
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Chennai to Ayodhya Tour Package 2026 | Ram Mandir VIP Yatra">
+<meta name="twitter:description" content="Book Chennai to Ayodhya tour package 2026. Includes flight assistance, Ram Mandir VIP pass, hotel stays, Saryu Aarti & AC cab. 4.9★ rated local travel agency.">
+<meta name="twitter:image" content="https://www.kashidharshan.com/assets/reviews/ayodhya-night.jpg">
 </head>
 <body>
 

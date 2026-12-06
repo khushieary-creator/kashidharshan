@@ -38,36 +38,6 @@
   <script>window.addEventListener("load",function(){setTimeout(function(){var s=document.createElement("script");s.async=true;s.crossOrigin="anonymous";s.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7513283731802791";document.head.appendChild(s);},1500);});</script>
 
 <script>
-document.addEventListener('DOMContentLoaded', function() {
-  document.querySelectorAll('form').forEach(function(form) {
-    form.addEventListener('submit', function(e) {
-      e.preventDefault();
-      var nameInput = this.querySelector('[name="name"]') || this.querySelector('[name="fullname"]') || this.querySelector('#name') || {};
-      var phoneInput = this.querySelector('[name="phone"]') || this.querySelector('[name="mobile"]') || this.querySelector('#phone') || {};
-      var dateInput = this.querySelector('[name="date"]') || this.querySelector('[name="travel_date"]') || this.querySelector('#date') || {};
-      
-      var name = nameInput.value || 'Guest';
-      var phone = phoneInput.value || '';
-      var date = dateInput.value || 'Upcoming';
-      var pkg = (document.title.split('|')[0] || 'Tour Package').trim();
-      
-      if (!phone || phone.length < 8) {
-        alert('Please enter a valid mobile number so we can send your itinerary & quote!');
-        return false;
-      }
-      
-      var waText = "Hi Kashi Dharshan! New Inquiry:\nPackage: " + pkg + "\nName: " + name + "\nPhone: " + phone + "\nTravel Date: " + date;
-      var waUrl = "https://wa.me/917011960307?text=" + encodeURIComponent(waText);
-      
-      window.open(waUrl, '_blank');
-      window.location.href = "thankyou";
-      return false;
-    });
-  });
-});
-</script>
-
-<script>
 function submitYatraFormToWhatsApp(e,pkg){
   if(window.submitYatraFormToWhatsApp && window.submitYatraFormToWhatsApp !== submitYatraFormToWhatsApp){
     return window.submitYatraFormToWhatsApp(e,pkg);
@@ -89,6 +59,30 @@ function submitYatraFormToWhatsApp(e,pkg){
   return false;
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.kashidharshan.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Tour Packages & Services",
+      "item": "https://www.kashidharshan.com/services"
+    }
+  ]
+}
+</script>
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kashi &amp; Ayodhya Tour Packages &amp; VIP Pass Services 2026">
+<meta name="twitter:description" content="Compare Kashi Varanasi, Ayodhya & Prayagraj tour packages from ₹2,900. All-inclusive 3★/4★ hotels, private AC cabs, VIP darshan passes & boat bookings.">
+<meta name="twitter:image" content="https://www.kashidharshan.com/assets/reviews/ayodhya-night.jpg">
 </head>
 <body>
 
@@ -227,7 +221,7 @@ function submitYatraFormToWhatsApp(e,pkg){
     </div>
     <div class="grid cols-3">
       <article class="card pkg reveal">
-        <div class="pkg-top"><img class="pkg-img" src="assets/destinations/kashi-temple.webp" alt="Varanasi Same Day Tour at Kashi Vishwanath Temple and Ganga Ghat" loading="lazy" decoding="async"></div>
+        <div class="pkg-top"><img width="212" height="250" class="pkg-img" src="assets/destinations/kashi-temple.webp" alt="Varanasi Same Day Tour at Kashi Vishwanath Temple and Ganga Ghat" loading="lazy" decoding="async"></div>
         <div class="pkg-body"><span class="days">1 Day Basis</span><h3>Varanasi (Kashi) Same Day Tour Package</h3>
           <p class="route">Varanasi &amp; Sarnath Sightseeing</p>
           <p class="muted" style="font-size:.92rem;">Visit Kashi Vishwanath Temple Corridor, Dashashwamedh Ghat, Assi Ghat, Sarnath, Kaal Bhairav, and evening Ganga River Aarti.</p>
@@ -235,7 +229,7 @@ function submitYatraFormToWhatsApp(e,pkg){
           <a href="varanasi-same-day-tour-package" class="btn btn-saffron" style="margin-top:8px;">Book Kashi Same Day Tour</a></div>
       </article>
       <article class="card pkg reveal">
-        <div class="pkg-top"><img class="pkg-img" src="assets/destinations/ganga-aarti.webp" alt="Kashi Vishwanath Ganga Aarti Varanasi" loading="lazy" decoding="async"><span class="badge">Bestseller</span></div>
+        <div class="pkg-top"><img width="800" height="533" class="pkg-img" src="assets/destinations/ganga-aarti.webp" alt="Kashi Vishwanath Ganga Aarti Varanasi" loading="lazy" decoding="async"><span class="badge">Bestseller</span></div>
         <div class="pkg-body"><span class="days">3 Days · 2 Nights</span><h3>Varanasi Tour Package (3D/2N Kashi Darshan)</h3>
           <p class="route">Varanasi · Kashi Vishwanath Corridor</p>
           <p class="muted" style="font-size:.92rem;">VIP Sugam Darshan at Shri Kashi Vishwanath Dham, Subah-e-Banaras sunrise boat ride, Dashashwamedh Ganga Aarti &amp; Sarnath.</p>
@@ -243,7 +237,7 @@ function submitYatraFormToWhatsApp(e,pkg){
           <a href="varanasi-tour-package" class="btn btn-saffron" style="margin-top:8px;">Book Varanasi Tour Package</a></div>
       </article>
       <article class="card pkg reveal">
-        <div class="pkg-top"><img class="pkg-img" src="assets/destinations/ram-mandir.webp" alt="Kashi & Ayodhya Sacred Circuit" loading="lazy" decoding="async"></div>
+        <div class="pkg-top"><img width="800" height="468" class="pkg-img" src="assets/destinations/ram-mandir.webp" alt="Kashi & Ayodhya Sacred Circuit" loading="lazy" decoding="async"></div>
         <div class="pkg-body"><span class="days">4 Days · 3 Nights</span><h3>Kashi &amp; Ayodhya Sacred Yatra</h3>
           <p class="route">Varanasi → Ayodhya</p>
           <p class="muted" style="font-size:.92rem;">Kashi Vishwanath Sugam Darshan &amp; Ganga Aarti in Varanasi, followed by Ram Janmabhoomi &amp; Hanuman Garhi in Ayodhya.</p>
@@ -251,7 +245,7 @@ function submitYatraFormToWhatsApp(e,pkg){
           <a href="ayodhya-varanasi-tour-package" class="btn btn-saffron" style="margin-top:8px;">Book Kashi &amp; Ayodhya Tour</a></div>
       </article>
       <article class="card pkg reveal">
-        <div class="pkg-top"><img class="pkg-img" src="assets/destinations/ram-mandir.webp" alt="Ram Mandir temple in Ayodhya" loading="lazy" decoding="async"></div>
+        <div class="pkg-top"><img width="800" height="468" class="pkg-img" src="assets/destinations/ram-mandir.webp" alt="Ram Mandir temple in Ayodhya" loading="lazy" decoding="async"></div>
         <div class="pkg-body"><span class="days">1 Day Basis</span><h3>Ayodhya Same Day Tour Package</h3>
           <p class="route">Ayodhya Sightseeing</p>
           <p class="muted" style="font-size:.92rem;">Quick 1-day yatra covering Ram Mandir VIP entry, Hanuman Garhi, and evening Saryu Aarti.</p>
@@ -259,7 +253,7 @@ function submitYatraFormToWhatsApp(e,pkg){
           <a href="ayodhya-same-day-tour" class="btn btn-saffron" style="margin-top:8px;">Book Ayodhya Same Day</a></div>
       </article>
       <article class="card pkg reveal">
-        <div class="pkg-top"><img class="pkg-img" src="assets/destinations/triveni-sangam.webp" alt="Ayodhya Prayagraj Tour Package with Ram Mandir and Triveni Sangam." loading="lazy" decoding="async"></div>
+        <div class="pkg-top"><img width="800" height="600" class="pkg-img" src="assets/destinations/triveni-sangam.webp" alt="Ayodhya Prayagraj Tour Package with Ram Mandir and Triveni Sangam." loading="lazy" decoding="async"></div>
         <div class="pkg-body"><span class="days">3 Days · 2 Nights</span><h3>Ayodhya Prayagraj Tour Package</h3>
           <p class="route">Ayodhya → Prayagraj</p>
           <p class="muted" style="font-size:.92rem;">Explore Ayodhya and Prayagraj with visits to Ram Janmabhoomi, Hanuman Garhi, Saryu River, and the holy Triveni Sangam.</p>
@@ -267,7 +261,7 @@ function submitYatraFormToWhatsApp(e,pkg){
           <a href="ayodhya-prayagraj-tour-package" class="btn btn-saffron" style="margin-top:8px;">Book Ayodhya Prayagraj</a></div>
       </article>
       <article class="card pkg reveal">
-        <div class="pkg-top"><img class="pkg-img" src="assets/destinations/triveni-sangam.webp" alt="Triveni Sangam, Prayagraj" loading="lazy" decoding="async"><span class="badge">Most loved</span></div>
+        <div class="pkg-top"><img width="800" height="600" class="pkg-img" src="assets/destinations/triveni-sangam.webp" alt="Triveni Sangam, Prayagraj" loading="lazy" decoding="async"><span class="badge">Most loved</span></div>
         <div class="pkg-body"><span class="days">5 Days · 4 Nights</span><h3>Kashi, Prayagraj &amp; Ayodhya Mahayatra</h3>
           <p class="route">Varanasi → Prayagraj → Ayodhya</p>
           <p class="muted" style="font-size:.92rem;">The essential trinity — Kashi Vishwanath, Triveni Sangam and Ram Janmabhoomi.</p>
@@ -275,7 +269,7 @@ function submitYatraFormToWhatsApp(e,pkg){
           <a href="ayodhya-prayagraj-varanasi-tour-package" class="btn btn-saffron" style="margin-top:8px;">Book 5-Day Yatra</a></div>
       </article>
       <article class="card pkg reveal">
-        <div class="pkg-top"><img class="pkg-img" src="assets/destinations/mandakini-river.webp" alt="Chitrakoot" loading="lazy" decoding="async"></div>
+        <div class="pkg-top"><img width="800" height="600" class="pkg-img" src="assets/destinations/mandakini-river.webp" alt="Chitrakoot" loading="lazy" decoding="async"></div>
         <div class="pkg-body"><span class="days">6 Days · 5 Nights</span><h3>Ayodhya Prayagraj Chitrakoot Varanasi Tour Package</h3>
           <p class="route">Ayodhya → Prayagraj → Chitrakoot → Varanasi</p>
           <p class="muted" style="font-size:.92rem;">Four sacred cities at an unhurried pace, including Ram's forest of exile.</p>
@@ -291,7 +285,7 @@ function submitYatraFormToWhatsApp(e,pkg){
           <a href="full-ramayana-circuit-tour-package" class="btn btn-saffron" style="margin-top:8px;">Book Ramayana Circuit</a></div>
       </article>
       <article class="card pkg reveal">
-        <div class="pkg-top"><img class="pkg-img" src="assets/destinations/prem-mandir.webp" alt="Prem Mandir, Vrindavan" loading="lazy" decoding="async"></div>
+        <div class="pkg-top"><img width="800" height="540" class="pkg-img" src="assets/destinations/prem-mandir.webp" alt="Prem Mandir, Vrindavan" loading="lazy" decoding="async"></div>
         <div class="pkg-body"><span class="days">3 Days · 2 Nights</span><h3>Mathura Vrindavan Tour Package</h3>
           <p class="route">Mathura → Vrindavan → Govardhan</p>
           <p class="muted" style="font-size:.92rem;">The lila-bhumi of Lord Krishna, with Banke Bihari &amp; Prem Mandir.</p>
@@ -299,7 +293,7 @@ function submitYatraFormToWhatsApp(e,pkg){
           <a href="mathura-tour-package" class="btn btn-saffron" style="margin-top:8px;">Book Mathura Vrindavan</a></div>
       </article>
             <article class="card pkg reveal">
-        <div class="pkg-top"><img class="pkg-img" src="assets/destinations/ram-mandir.webp" alt="Ayodhya 3-Day Ram Mandir Tour Package" loading="lazy" decoding="async"></div>
+        <div class="pkg-top"><img width="800" height="468" class="pkg-img" src="assets/destinations/ram-mandir.webp" alt="Ayodhya 3-Day Ram Mandir Tour Package" loading="lazy" decoding="async"></div>
         <div class="pkg-body"><span class="days">3 Days · 2 Nights</span><h3>Ayodhya Ram Mandir 3-Day Family Tour</h3>
           <p class="route">Ram Mandir VIP Pass · Hanuman Garhi · Chhapaiya</p>
           <p class="muted" style="font-size:.92rem;">Unhurried 3-day Ayodhya pilgrimage with Ram Path hotel, Saryu boat ride, and priority temple darshan.</p>
@@ -307,7 +301,7 @@ function submitYatraFormToWhatsApp(e,pkg){
           <a href="ayodhya-dharshan-tour-package" class="btn btn-saffron" style="margin-top:8px;">Book 3-Day Ayodhya Tour</a></div>
       </article>
       <article class="card pkg reveal">
-        <div class="pkg-top"><img class="pkg-img" src="assets/lucknow_ayodhya_highway.webp" alt="Lucknow to Ayodhya Same Day Tour by AC Cab" loading="lazy" decoding="async"></div>
+        <div class="pkg-top"><img width="1264" height="848" class="pkg-img" src="assets/lucknow_ayodhya_highway.webp" alt="Lucknow to Ayodhya Same Day Tour by AC Cab" loading="lazy" decoding="async"></div>
         <div class="pkg-body"><span class="days">1 Day Express</span><h3>Lucknow to Ayodhya Same Day Tour</h3>
           <p class="route">LKO Airport / Charbagh Pickup · Ram Mandir · Drop</p>
           <p class="muted" style="font-size:.92rem;">Direct highway private AC cab from Lucknow Airport or Railway Station for VIP Ram Mandir &amp; Saryu Aarti.</p>
@@ -315,7 +309,7 @@ function submitYatraFormToWhatsApp(e,pkg){
           <a href="lucknow-to-ayodhya-same-day-tour-package" class="btn btn-saffron" style="margin-top:8px;">Book Lucknow Cab Tour</a></div>
       </article>
       <article class="card pkg reveal">
-        <div class="pkg-top"><img class="pkg-img" src="assets/destinations/prem-mandir.webp" alt="Mathura Vrindavan Braj Tour Package" loading="lazy" decoding="async"></div>
+        <div class="pkg-top"><img width="800" height="540" class="pkg-img" src="assets/destinations/prem-mandir.webp" alt="Mathura Vrindavan Braj Tour Package" loading="lazy" decoding="async"></div>
         <div class="pkg-body"><span class="days">3 Days · 2 Nights</span><h3>Mathura Vrindavan Complete Braj Yatra</h3>
           <p class="route">Krishna Janmabhoomi · Banke Bihari · Prem Mandir</p>
           <p class="muted" style="font-size:.92rem;">All-inclusive Braj Bhoomi tour with Banke Bihari darshan assistance, Govardhan Parikrama &amp; AC transport.</p>

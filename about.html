@@ -100,37 +100,6 @@
 }
 </script>
 
-
-<script>
-document.addEventListener('DOMContentLoaded', function() {
-  document.querySelectorAll('form').forEach(function(form) {
-    form.addEventListener('submit', function(e) {
-      e.preventDefault();
-      var nameInput = this.querySelector('[name="name"]') || this.querySelector('[name="fullname"]') || this.querySelector('#name') || {};
-      var phoneInput = this.querySelector('[name="phone"]') || this.querySelector('[name="mobile"]') || this.querySelector('#phone') || {};
-      var dateInput = this.querySelector('[name="date"]') || this.querySelector('[name="travel_date"]') || this.querySelector('#date') || {};
-      
-      var name = nameInput.value || 'Guest';
-      var phone = phoneInput.value || '';
-      var date = dateInput.value || 'Upcoming';
-      var pkg = (document.title.split('|')[0] || 'Tour Package').trim();
-      
-      if (!phone || phone.length < 8) {
-        alert('Please enter a valid mobile number so we can send your itinerary & quote!');
-        return false;
-      }
-      
-      var waText = "Hi Kashi Dharshan! New Inquiry:\nPackage: " + pkg + "\nName: " + name + "\nPhone: " + phone + "\nTravel Date: " + date;
-      var waUrl = "https://wa.me/917011960307?text=" + encodeURIComponent(waText);
-      
-      window.open(waUrl, '_blank');
-      window.location.href = "thankyou";
-      return false;
-    });
-  });
-});
-</script>
-
 <script>
 function submitYatraFormToWhatsApp(e,pkg){
   if(window.submitYatraFormToWhatsApp && window.submitYatraFormToWhatsApp !== submitYatraFormToWhatsApp){
@@ -153,6 +122,30 @@ function submitYatraFormToWhatsApp(e,pkg){
   return false;
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.kashidharshan.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "About Kashi Dharshan",
+      "item": "https://www.kashidharshan.com/about"
+    }
+  ]
+}
+</script>
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="About Kashi Dharshan | Trusted Varanasi &amp; Ayodhya Yatra">
+<meta name="twitter:description" content="About Kashi Dharshan Travels: Govt-registered Varanasi & Ayodhya yatra agency. 12,000+ happy pilgrims, VIP darshan passes, AC cabs & local pandit guides.">
+<meta name="twitter:image" content="https://www.kashidharshan.com/assets/reviews/ayodhya-night.jpg">
 </head>
 <body>
 

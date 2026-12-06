@@ -96,43 +96,6 @@
 
 <!-- Breadcrumb Schema -->
 
-
-
-
-
-
-
-
-<script>
-document.addEventListener('DOMContentLoaded', function() {
-  document.querySelectorAll('form').forEach(function(form) {
-    form.addEventListener('submit', function(e) {
-      e.preventDefault();
-      var nameInput = this.querySelector('[name="name"]') || this.querySelector('[name="fullname"]') || this.querySelector('#name') || {};
-      var phoneInput = this.querySelector('[name="phone"]') || this.querySelector('[name="mobile"]') || this.querySelector('#phone') || {};
-      var dateInput = this.querySelector('[name="date"]') || this.querySelector('[name="travel_date"]') || this.querySelector('#date') || {};
-      
-      var name = nameInput.value || 'Guest';
-      var phone = phoneInput.value || '';
-      var date = dateInput.value || 'Upcoming';
-      var pkg = (document.title.split('|')[0] || 'Tour Package').trim();
-      
-      if (!phone || phone.length < 8) {
-        alert('Please enter a valid mobile number so we can send your itinerary & quote!');
-        return false;
-      }
-      
-      var waText = "Hi Kashi Dharshan! New Inquiry:\nPackage: " + pkg + "\nName: " + name + "\nPhone: " + phone + "\nTravel Date: " + date;
-      var waUrl = "https://wa.me/917011960307?text=" + encodeURIComponent(waText);
-      
-      window.open(waUrl, '_blank');
-      window.location.href = "thankyou";
-      return false;
-    });
-  });
-});
-</script>
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -140,7 +103,7 @@ document.addEventListener('DOMContentLoaded', function() {
     {
       "@type": "TravelAgency",
       "datePublished": "2026-01-01",
-      "dateModified": "2026-12-06T11:35:00+05:30",
+      "dateModified": "2026-12-06T12:55:00+05:30",
       "@id": "https://www.kashidharshan.com/#org",
       "name": "Kashi Dharshan",
       "alternateName": ["Kashi Dharshan Teerth Yatra", "Kashi Darshan", "Kashi Vishwanath VIP Darshan"],
@@ -302,6 +265,10 @@ function submitYatraFormToWhatsApp(e,pkg){
   return false;
 }
 </script>
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Varanasi Tour Package 2026 | Kashi Darshan Yatra & Cabs">
+<meta name="twitter:description" content="Book official Varanasi Tour Package 2026 from ₹4,999. Includes Kashi Vishwanath VIP pass, Ganga Aarti boat ride, Sarnath & AC cab. 4.9★ rated local agency.">
+<meta name="twitter:image" content="https://www.kashidharshan.com/assets/reviews/ayodhya-night.jpg">
 </head>
 <body>
 

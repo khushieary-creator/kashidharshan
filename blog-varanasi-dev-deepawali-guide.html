@@ -29,7 +29,7 @@
   "description": "Planning to experience Dev Deepawali in Varanasi (Kashi)? Read our complete guide on ghat lighting, boat booking costs, Ganga Aarti timings, and packages.",
   "image": "assets/destinations/ganga-aarti.webp",
   "datePublished": "2026-07-22",
-  "dateModified": "2026-12-06T11:35:00+05:30",
+  "dateModified": "2026-12-06T12:55:00+05:30",
   "author": {
     "@type": "Organization",
     "name": "Kashi Dharshan Travels"
@@ -44,36 +44,6 @@
   },
   "mainEntityOfPage": "https://www.kashidharshan.com/blog-varanasi-dev-deepawali-guide"
 }
-</script>
-
-<script>
-document.addEventListener('DOMContentLoaded', function() {
-  document.querySelectorAll('form').forEach(function(form) {
-    form.addEventListener('submit', function(e) {
-      e.preventDefault();
-      var nameInput = this.querySelector('[name="name"]') || this.querySelector('[name="fullname"]') || this.querySelector('#name') || {};
-      var phoneInput = this.querySelector('[name="phone"]') || this.querySelector('[name="mobile"]') || this.querySelector('#phone') || {};
-      var dateInput = this.querySelector('[name="date"]') || this.querySelector('[name="travel_date"]') || this.querySelector('#date') || {};
-      
-      var name = nameInput.value || 'Guest';
-      var phone = phoneInput.value || '';
-      var date = dateInput.value || 'Upcoming';
-      var pkg = (document.title.split('|')[0] || 'Tour Package').trim();
-      
-      if (!phone || phone.length < 8) {
-        alert('Please enter a valid mobile number so we can send your itinerary & quote!');
-        return false;
-      }
-      
-      var waText = "Hi Kashi Dharshan! New Inquiry:\nPackage: " + pkg + "\nName: " + name + "\nPhone: " + phone + "\nTravel Date: " + date;
-      var waUrl = "https://wa.me/917011960307?text=" + encodeURIComponent(waText);
-      
-      window.open(waUrl, '_blank');
-      window.location.href = "thankyou";
-      return false;
-    });
-  });
-});
 </script>
 
 <meta name="geo.region" content="IN-UP">
@@ -102,6 +72,42 @@ function submitYatraFormToWhatsApp(e,pkg){
   return false;
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Dev Deepawali aur Diwali me kya antar hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Diwali Bhagwan Ram ke Ayodhya lautne ki khushi me manayi jaati hai, jabki Dev Deepawali uske 15 din baad Kashi me Bhagwan Shiva dwara Tripurasur vadh ki khushi me devtaon dwara manayi jaati hai."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kya Dev Deepawali ke din boats block hoti hain?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Haan, Dev Deepawali ke din local police aur administration boat operations ko regularize karte hain. Last-minute boat milna lagbhag namumkin hota hai, isliye pehle se booking karna zaroori hai."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kashi Vishwanath Mandir me Dev Deepawali par kya vishesh hota hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kashi Vishwanath Mandir corridor ko lakhon phoolon aur diyon se sajaya jata hai. Mandir ke darshan timings normal rehte hain, par bheed bohot zyada hoti hai. Learn more about schedules in our Ganga Aarti Timings and Ghats Guide ."
+      }
+    }
+  ]
+}
+</script>
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Varanasi Dev Deepawali Guide: Timings, Boats &amp; Packages">
+<meta name="twitter:description" content="Complete Varanasi Dev Deepawali guide: 84 ghats lamp lighting schedule, boat ride booking rates, best ghats to visit & 3-day festival tour packages.">
+<meta name="twitter:image" content="https://www.kashidharshan.com/assets/reviews/ayodhya-night.jpg">
 </head>
 <body>
 

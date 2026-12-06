@@ -672,39 +672,6 @@
 
 
 
-
-<script>
-document.addEventListener('DOMContentLoaded', function() {
-  document.querySelectorAll('form').forEach(function(form) {
-    form.addEventListener('submit', function(e) {
-      e.preventDefault();
-      var nameInput = this.querySelector('[name="name"]') || this.querySelector('[name="fullname"]') || this.querySelector('#name') || {};
-      var phoneInput = this.querySelector('[name="phone"]') || this.querySelector('[name="mobile"]') || this.querySelector('#phone') || {};
-      var dateInput = this.querySelector('[name="date"]') || this.querySelector('[name="travel_date"]') || this.querySelector('#date') || {};
-      
-      var name = nameInput.value || 'Guest';
-      var phone = phoneInput.value || '';
-      var date = dateInput.value || 'Upcoming';
-      var pkg = (document.title.split('|')[0] || 'Tour Package').trim();
-      
-      if (!phone || phone.length < 8) {
-        alert('Please enter a valid mobile number so we can send your itinerary & quote!');
-        return false;
-      }
-      
-      var waText = "Hi Kashi Dharshan! New Inquiry:\nPackage: " + pkg + "\nName: " + name + "\nPhone: " + phone + "\nTravel Date: " + date;
-      var waUrl = "https://wa.me/917011960307?text=" + encodeURIComponent(waText);
-      
-      window.open(waUrl, '_blank');
-      window.location.href = "thankyou";
-      return false;
-    });
-  });
-});
-</script>
-
-
-
 <!-- 1. TravelAgency Schema -->
 <script type="application/ld+json">
 {
@@ -1202,7 +1169,7 @@ function submitYatraFormToWhatsApp(e,pkg){
         </div>
       </div>
       <div class="reveal">
-        <div class="frame arch" style="height:440px;"><img src="assets/reviews/group-varanasi.jpg" alt="International pilgrims and NRIs enjoying Kashi Ganga Aarti boat tour" loading="lazy" style="width:100%; height:100%; object-fit:cover;" decoding="async"></div>
+        <div class="frame arch" style="height:440px;"><img width="900" height="506" src="assets/reviews/group-varanasi.jpg" alt="International pilgrims and NRIs enjoying Kashi Ganga Aarti boat tour" loading="lazy" style="width:100%; height:100%; object-fit:cover;" decoding="async"></div>
       </div>
     </div>
   </div>
@@ -1248,7 +1215,7 @@ function submitYatraFormToWhatsApp(e,pkg){
     <div class="grid cols-3">
       <!-- NEW YEAR 2027 SACRED PILGRIMAGE PACKAGE CARD -->
       <a class="card pkg reveal" href="blog-varanasi-ayodhya-new-year-2027-tour-package-guide" style="color:inherit; border: 2px solid #d97706; background: #fffcf7;">
-        <div class="pkg-top"><img class="pkg-img" src="assets/destinations/kashi-temple.webp" alt="New Year 2027 Varanasi and Ayodhya Tour Package" loading="lazy" decoding="async"><span class="badge" style="background:#b45309;">❄️ Winter &amp; New Year 2027</span></div>
+        <div class="pkg-top"><img width="212" height="250" class="pkg-img" src="assets/destinations/kashi-temple.webp" alt="New Year 2027 Varanasi and Ayodhya Tour Package" loading="lazy" decoding="async"><span class="badge" style="background:#b45309;">❄️ Winter &amp; New Year 2027</span></div>
         <div class="pkg-body"><span class="days" style="color:#b45309; font-weight:700;">4 Days · 3 Nights</span><h3>New Year 2027 Kashi &amp; Ayodhya Yatra</h3>
           <p class="route">VIP Kashi Vishwanath Sugam Darshan · Ram Mandir VIP Entry · Heated Hotel Stays</p>
           <div class="price">₹13,500 <small>/ person (All Inclusive)</small></div>
@@ -1256,42 +1223,42 @@ function submitYatraFormToWhatsApp(e,pkg){
       </a>
 
       <a class="card pkg reveal" href="varanasi-same-day-tour-package" style="color:inherit;">
-        <div class="pkg-top"><img class="pkg-img" src="assets/destinations/kashi-temple.webp" alt="Varanasi Same Day Tour at Kashi Vishwanath Temple and Ganga Ghat" loading="lazy" decoding="async"></div>
+        <div class="pkg-top"><img width="212" height="250" class="pkg-img" src="assets/destinations/kashi-temple.webp" alt="Varanasi Same Day Tour at Kashi Vishwanath Temple and Ganga Ghat" loading="lazy" decoding="async"></div>
         <div class="pkg-body"><span class="days">1 Day Basis</span><h3>1-Day Kashi Darshan Tour Package</h3>
           <p class="route">Kashi Vishwanath Corridor · Dashashwamedh Aarti · Sarnath · Boat Ride</p>
           <div class="price">₹2,900 <small>/ vehicle (Min. 3 Persons)</small></div>
           <span class="link-arrow" style="margin-top:6px;">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
       </a>
       <a class="card pkg reveal" href="kashi-tour-package" style="color:inherit;">
-        <div class="pkg-top"><img class="pkg-img" src="assets/destinations/ganga-aarti.webp" alt="Kashi Tour Package Kashi Vishwanath Ganga Aarti" loading="lazy" decoding="async"><span class="badge">⭐ Most Popular</span></div>
+        <div class="pkg-top"><img width="800" height="533" class="pkg-img" src="assets/destinations/ganga-aarti.webp" alt="Kashi Tour Package Kashi Vishwanath Ganga Aarti" loading="lazy" decoding="async"><span class="badge">⭐ Most Popular</span></div>
         <div class="pkg-body"><span class="days">3 Days · 2 Nights</span><h3>Kashi Tour Package (3D/2N Complete Yatra)</h3>
           <p class="route">Kashi Vishwanath Sugam Darshan · Ganga Aarti · Kaal Bhairav · Sarnath</p>
           <div class="price">₹7,900 <small>/ person (Min. 2 Persons)</small></div>
           <span class="link-arrow" style="margin-top:6px;">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
       </a>
       <a class="card pkg reveal" href="ayodhya-varanasi-tour-package" style="color:inherit;">
-        <div class="pkg-top"><img class="pkg-img" src="assets/destinations/ram-mandir.webp" alt="Ram Mandir Ayodhya & Kashi Vishwanath Varanasi" loading="lazy" decoding="async"></div>
+        <div class="pkg-top"><img width="800" height="468" class="pkg-img" src="assets/destinations/ram-mandir.webp" alt="Ram Mandir Ayodhya & Kashi Vishwanath Varanasi" loading="lazy" decoding="async"></div>
         <div class="pkg-body"><span class="days">4 Days · 3 Nights</span><h3>Kashi &amp; Ayodhya Sacred Yatra</h3>
           <p class="route">Kashi Vishwanath · Ganga Aarti · Ram Mandir · Hanuman Garhi</p>
           <div class="price">₹12,900 <small>/ person (Min. 2 Persons)</small></div>
           <span class="link-arrow" style="margin-top:6px;">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
       </a>
       <a class="card pkg reveal" href="ayodhya-same-day-tour" style="color:inherit;">
-        <div class="pkg-top"><img class="pkg-img" src="assets/destinations/ram-mandir.webp" alt="Ram Mandir temple in Ayodhya" loading="lazy" decoding="async"></div>
+        <div class="pkg-top"><img width="800" height="468" class="pkg-img" src="assets/destinations/ram-mandir.webp" alt="Ram Mandir temple in Ayodhya" loading="lazy" decoding="async"></div>
         <div class="pkg-body"><span class="days">1 Day Basis</span><h3>Ayodhya Same Day Tour Package</h3>
           <p class="route">VIP Ram Mandir entry · Hanuman Garhi · Saryu Aarti</p>
           <div class="price">₹2,900 <small>/ vehicle (Min. 3 Persons)</small></div>
           <span class="link-arrow" style="margin-top:6px;">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
       </a>
       <a class="card pkg reveal" href="ayodhya-prayagraj-varanasi-tour-package" style="color:inherit;">
-        <div class="pkg-top"><img class="pkg-img" src="assets/destinations/triveni-sangam.webp" alt="Triveni Sangam, Prayagraj" loading="lazy" decoding="async"><span class="badge">Most loved</span></div>
+        <div class="pkg-top"><img width="800" height="600" class="pkg-img" src="assets/destinations/triveni-sangam.webp" alt="Triveni Sangam, Prayagraj" loading="lazy" decoding="async"><span class="badge">Most loved</span></div>
         <div class="pkg-body"><span class="days">5 Days · 4 Nights</span><h3>Kashi, Prayagraj &amp; Ayodhya Mahayatra</h3>
           <p class="route">Kashi Vishwanath · Triveni Sangam · Ram Mandir</p>
           <div class="price">₹17,500 <small>/ person (Min. 2 Persons)</small></div>
           <span class="link-arrow" style="margin-top:6px;">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
       </a>
       <a class="card pkg reveal" href="ayodhya-prayagraj-chitrakoot-varanasi-tour-package" style="color:inherit;">
-        <div class="pkg-top"><img class="pkg-img" src="assets/destinations/mandakini-river.webp" alt="Chitrakoot" loading="lazy" decoding="async"></div>
+        <div class="pkg-top"><img width="800" height="600" class="pkg-img" src="assets/destinations/mandakini-river.webp" alt="Chitrakoot" loading="lazy" decoding="async"></div>
         <div class="pkg-body"><span class="days">6 Days · 5 Nights</span><h3>Kashi, Prayagraj, Chitrakoot &amp; Ayodhya Yatra</h3>
           <p class="route">Four sacred cities at an unhurried pace</p>
           <div class="price">₹23,900 <small>/ person (Min. 2 Persons)</small></div>
@@ -1509,7 +1476,7 @@ function submitYatraFormToWhatsApp(e,pkg){
         <div class="video-track-container" id="videoTrack">
           <!-- Card 1 -->
           <div class="video-card" onclick="openVideoModal(1)">
-            <img src="assets/reviews/review1.jpg" alt="Aarti & Family Review" loading="lazy" decoding="async">
+            <img width="900" height="490" src="assets/reviews/review1.jpg" alt="Aarti & Family Review" loading="lazy" decoding="async">
             <div class="video-card-overlay"></div>
             <div class="play-btn-circle">
               <div class="play-btn-inner"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
@@ -1523,7 +1490,7 @@ function submitYatraFormToWhatsApp(e,pkg){
           </div>
           <!-- Card 2 -->
           <div class="video-card" onclick="openVideoModal(2)">
-            <img src="assets/reviews/review2.jpg" alt="Rajesh Dwivedi Review" loading="lazy" decoding="async">
+            <img width="900" height="506" src="assets/reviews/review2.jpg" alt="Rajesh Dwivedi Review" loading="lazy" decoding="async">
             <div class="video-card-overlay"></div>
             <div class="play-btn-circle">
               <div class="play-btn-inner"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
@@ -1537,7 +1504,7 @@ function submitYatraFormToWhatsApp(e,pkg){
           </div>
           <!-- Card 3 -->
           <div class="video-card" onclick="openVideoModal(3)">
-            <img src="assets/reviews/review3.jpg" alt="Sunita Verma Review" loading="lazy" decoding="async">
+            <img width="900" height="675" src="assets/reviews/review3.jpg" alt="Sunita Verma Review" loading="lazy" decoding="async">
             <div class="video-card-overlay"></div>
             <div class="play-btn-circle">
               <div class="play-btn-inner"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
@@ -1551,7 +1518,7 @@ function submitYatraFormToWhatsApp(e,pkg){
           </div>
           <!-- Card 4 -->
           <div class="video-card" onclick="openVideoModal(4)">
-            <img src="assets/reviews/review4.jpg" alt="Devendra Patel Review" loading="lazy" decoding="async">
+            <img width="677" height="900" src="assets/reviews/review4.jpg" alt="Devendra Patel Review" loading="lazy" decoding="async">
             <div class="video-card-overlay"></div>
             <div class="play-btn-circle">
               <div class="play-btn-inner"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
@@ -1565,7 +1532,7 @@ function submitYatraFormToWhatsApp(e,pkg){
           </div>
           <!-- Card 5 -->
           <div class="video-card" onclick="openVideoModal(5)">
-            <img src="assets/reviews/review5.jpg" alt="Meera Nair Review" loading="lazy" decoding="async">
+            <img width="900" height="675" src="assets/reviews/review5.jpg" alt="Meera Nair Review" loading="lazy" decoding="async">
             <div class="video-card-overlay"></div>
             <div class="play-btn-circle">
               <div class="play-btn-inner"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
@@ -1579,7 +1546,7 @@ function submitYatraFormToWhatsApp(e,pkg){
           </div>
           <!-- Card 6 -->
           <div class="video-card" onclick="openVideoModal(6)">
-            <img src="assets/reviews/review6.jpg" alt="Karan Johar Review" loading="lazy" decoding="async">
+            <img width="677" height="900" src="assets/reviews/review6.jpg" alt="Karan Johar Review" loading="lazy" decoding="async">
             <div class="video-card-overlay"></div>
             <div class="play-btn-circle">
               <div class="play-btn-inner"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
@@ -1593,7 +1560,7 @@ function submitYatraFormToWhatsApp(e,pkg){
           </div>
           <!-- Card 7 -->
           <div class="video-card" onclick="openVideoModal(7)">
-            <img src="assets/reviews/review7.jpg" alt="Pooja & Vinay Review" loading="lazy" decoding="async">
+            <img width="395" height="900" src="assets/reviews/review7.jpg" alt="Pooja & Vinay Review" loading="lazy" decoding="async">
             <div class="video-card-overlay"></div>
             <div class="play-btn-circle">
               <div class="play-btn-inner"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
@@ -1607,7 +1574,7 @@ function submitYatraFormToWhatsApp(e,pkg){
           </div>
           <!-- Card 8 -->
           <div class="video-card" onclick="openVideoModal(8)">
-            <img src="assets/reviews/review8.jpg" alt="Satish Mishra Review" loading="lazy" decoding="async">
+            <img width="900" height="363" src="assets/reviews/review8.jpg" alt="Satish Mishra Review" loading="lazy" decoding="async">
             <div class="video-card-overlay"></div>
             <div class="play-btn-circle">
               <div class="play-btn-inner"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>

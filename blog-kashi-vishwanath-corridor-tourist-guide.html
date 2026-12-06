@@ -40,7 +40,7 @@
   "description": "Comprehensive 2026 guide to exploring Shri Kashi Vishwanath Dham Corridor in Varanasi, including entry gates, locker rules, golf carts, and riverfront ghat access.",
   "image": "https://www.kashidharshan.com/assets/destinations/kashi-temple.webp",
   "datePublished": "2026-09-22",
-  "dateModified": "2026-12-06T11:35:00+05:30",
+  "dateModified": "2026-12-06T12:55:00+05:30",
   "author": {
     "@type": "Organization",
     "name": "Kashi Dharshan",
@@ -102,36 +102,6 @@
     { "@type": "ListItem", "position": 3, "name": "Kashi Vishwanath Corridor Tourist Guide 2026", "item": "https://www.kashidharshan.com/blog-kashi-vishwanath-corridor-tourist-guide" }
   ]
 }
-</script>
-
-<script>
-document.addEventListener('DOMContentLoaded', function() {
-  document.querySelectorAll('form').forEach(function(form) {
-    form.addEventListener('submit', function(e) {
-      e.preventDefault();
-      var nameInput = this.querySelector('[name="name"]') || this.querySelector('[name="fullname"]') || this.querySelector('#name') || {};
-      var phoneInput = this.querySelector('[name="phone"]') || this.querySelector('[name="mobile"]') || this.querySelector('#phone') || {};
-      var dateInput = this.querySelector('[name="date"]') || this.querySelector('[name="travel_date"]') || this.querySelector('#date') || {};
-      
-      var name = nameInput.value || 'Guest';
-      var phone = phoneInput.value || '';
-      var date = dateInput.value || 'Upcoming';
-      var pkg = (document.title.split('|')[0] || 'Tour Package').trim();
-      
-      if (!phone || phone.length < 8) {
-        alert('Please enter a valid mobile number so we can send your itinerary & quote!');
-        return false;
-      }
-      
-      var waText = "Hi Kashi Dharshan! New Inquiry:\nPackage: " + pkg + "\nName: " + name + "\nPhone: " + phone + "\nTravel Date: " + date;
-      var waUrl = "https://wa.me/917011960307?text=" + encodeURIComponent(waText);
-      
-      window.open(waUrl, '_blank');
-      window.location.href = "thankyou";
-      return false;
-    });
-  });
-});
 </script>
 
 <script>

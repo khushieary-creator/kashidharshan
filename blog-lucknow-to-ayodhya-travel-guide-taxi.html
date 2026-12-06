@@ -29,7 +29,7 @@
   "description": "Complete travel guide from Lucknow to Ayodhya. Compare distances, road routes, taxi fares, bus options, and train schedules including Vande Bharat Express.",
   "image": "https://www.kashidharshan.com/assets/reviews/ayodhya-night.jpg",
   "datePublished": "2026-07-04",
-  "dateModified": "2026-12-06T11:35:00+05:30",
+  "dateModified": "2026-12-06T12:55:00+05:30",
   "author": {
     "@type": "Organization",
     "name": "Kashi Dharshan Travels"
@@ -48,36 +48,6 @@
 
   <!-- Google AdSense -->
   <script>window.addEventListener("load",function(){setTimeout(function(){var s=document.createElement("script");s.async=true;s.crossOrigin="anonymous";s.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7513283731802791";document.head.appendChild(s);},1500);});</script>
-
-<script>
-document.addEventListener('DOMContentLoaded', function() {
-  document.querySelectorAll('form').forEach(function(form) {
-    form.addEventListener('submit', function(e) {
-      e.preventDefault();
-      var nameInput = this.querySelector('[name="name"]') || this.querySelector('[name="fullname"]') || this.querySelector('#name') || {};
-      var phoneInput = this.querySelector('[name="phone"]') || this.querySelector('[name="mobile"]') || this.querySelector('#phone') || {};
-      var dateInput = this.querySelector('[name="date"]') || this.querySelector('[name="travel_date"]') || this.querySelector('#date') || {};
-      
-      var name = nameInput.value || 'Guest';
-      var phone = phoneInput.value || '';
-      var date = dateInput.value || 'Upcoming';
-      var pkg = (document.title.split('|')[0] || 'Tour Package').trim();
-      
-      if (!phone || phone.length < 8) {
-        alert('Please enter a valid mobile number so we can send your itinerary & quote!');
-        return false;
-      }
-      
-      var waText = "Hi Kashi Dharshan! New Inquiry:\nPackage: " + pkg + "\nName: " + name + "\nPhone: " + phone + "\nTravel Date: " + date;
-      var waUrl = "https://wa.me/917011960307?text=" + encodeURIComponent(waText);
-      
-      window.open(waUrl, '_blank');
-      window.location.href = "thankyou";
-      return false;
-    });
-  });
-});
-</script>
 
 <meta name="geo.region" content="IN-UP">
 <meta name="geo.placename" content="Varanasi">
@@ -105,6 +75,42 @@ function submitYatraFormToWhatsApp(e,pkg){
   return false;
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much is the taxi fare from Lucknow Airport to Ayodhya?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A standard one-way private taxi (Sedan) from Lucknow Airport to Ayodhya costs around ₹2,500 to ₹3,000, inclusive of toll taxes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a direct flight between Lucknow and Ayodhya?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. There are no commercial flights between Lucknow and Ayodhya since they are only 135 km apart. Roads and trains are the primary transit methods."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Vande Bharat train run daily between Lucknow and Ayodhya?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, the Lucknow-Gorakhpur Vande Bharat Express operates 6 days a week (except Saturdays), taking just under 2 hours."
+      }
+    }
+  ]
+}
+</script>
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Lucknow to Ayodhya Travel Guide: Distance, Cabs & Trains">
+<meta name="twitter:description" content="Complete travel guide from Lucknow to Ayodhya (135 km). Compare taxi fares, Vande Bharat trains, bus routes & same-day Ram Mandir darshan tips.">
+<meta name="twitter:image" content="https://www.kashidharshan.com/assets/reviews/ayodhya-night.jpg">
 </head>
 <body>
 
