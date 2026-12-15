@@ -182,6 +182,23 @@ function submitYatraFormToWhatsApp(e,pkg){
 <meta name="twitter:title" content="Kashi &amp; Ayodhya Yatra Cost Calculator 2026 | Trip Budget">
 <meta name="twitter:description" content="Calculate your Kashi Varanasi & Ayodhya trip budget instantly. Estimate costs for hotels, private AC cabs, trains, flights & VIP Kashi Vishwanath passes.">
 <meta name="twitter:image" content="https://www.kashidharshan.com/assets/reviews/ayodhya-night.jpg">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How does the Kashi & Ayodhya Yatra Cost Calculator work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Select your preferred complete circuit route (Kashi 3D/2N, Kashi+Ayodhya 4D/3N, or 3-Dham 5D/4N), hotel comfort category, and private AC vehicle to view an instant estimated family tour package budget."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -460,8 +477,9 @@ function calculateCost() {
   
   // Add-ons
   let addonsCost = 0;
-  if (document.getElementById('vip_darshan').checked) {
-    addonsCost += parseInt(document.getElementById('vip_darshan').value) * yatris;
+  var vipEl = document.getElementById('vip_darshan');
+  if (vipEl && vipEl.checked) {
+    addonsCost += parseInt(vipEl.value) * yatris;
   }
   if (document.getElementById('pandit_guide').checked) {
     addonsCost += parseInt(document.getElementById('pandit_guide').value);
