@@ -275,6 +275,7 @@ function submitYatraFormToWhatsApp(e,pkg){
     </div>
   </div>
 </nav>
+<main>
 
 <header class="section section--tight center" style="background:var(--bg-panel); border-bottom:1px solid var(--line-soft);">
   <div class="container" style="max-width:800px;">
@@ -323,17 +324,17 @@ function submitYatraFormToWhatsApp(e,pkg){
           
           <div>
             <label style="display:block; font-weight:600; margin-bottom:4px; font-size:0.9rem;">Your Name</label>
-            <input type="text" name="name" required placeholder="Enter full name" style="width:100%; padding:10px; border-radius:var(--r-sm); border:1px solid var(--line); font-family:inherit;">
+            <input type="text" name="name" required placeholder="Enter full name" style="width:100%; padding:10px; border-radius:var(--r-sm); border:1px solid var(--line); font-family:inherit;" aria-label="Enter full name">
           </div>
           
           <div>
             <label style="display:block; font-weight:600; margin-bottom:4px; font-size:0.9rem;">Phone Number (WhatsApp)</label>
-            <input type="tel" name="phone" required placeholder="Enter mobile number" style="width:100%; padding:10px; border-radius:var(--r-sm); border:1px solid var(--line); font-family:inherit;">
+            <input type="tel" name="phone" required placeholder="Enter mobile number" style="width:100%; padding:10px; border-radius:var(--r-sm); border:1px solid var(--line); font-family:inherit;" aria-label="Enter mobile number">
           </div>
 
           <div>
             <label style="display:block; font-weight:600; margin-bottom:4px; font-size:0.9rem;">Mode of Travel</label>
-            <select name="travel_mode" style="width:100%; padding:10px; border-radius:var(--r-sm); border:1px solid var(--line); font-family:inherit; background:white;">
+            <select name="travel_mode" style="width:100%; padding:10px; border-radius:var(--r-sm); border:1px solid var(--line); font-family:inherit; background:white;" aria-label="Travel Mode">
               <option value="flight">By Direct Flight (2 Hours)</option>
               <option value="train">By Train (Direct Express Trains)</option>
               <option value="none">Only Local Arrangements (Hotel + Cab)</option>
@@ -343,11 +344,11 @@ function submitYatraFormToWhatsApp(e,pkg){
           <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
             <div>
               <label style="display:block; font-weight:600; margin-bottom:4px; font-size:0.9rem;">Yatris count</label>
-              <input type="number" name="people" min="1" required value="2" style="width:100%; padding:10px; border-radius:var(--r-sm); border:1px solid var(--line); font-family:inherit;">
+              <input type="number" name="people" min="1" required value="2" style="width:100%; padding:10px; border-radius:var(--r-sm); border:1px solid var(--line); font-family:inherit;" aria-label="People">
             </div>
             <div>
               <label style="display:block; font-weight:600; margin-bottom:4px; font-size:0.9rem;">Travel Dates</label>
-              <input type="text" name="dates" placeholder="e.g. Nov 15" required style="width:100%; padding:10px; border-radius:var(--r-sm); border:1px solid var(--line); font-family:inherit;">
+              <input type="text" name="dates" placeholder="e.g. Nov 15" required style="width:100%; padding:10px; border-radius:var(--r-sm); border:1px solid var(--line); font-family:inherit;" aria-label="e.g. Nov 15">
             </div>
           </div>
 
@@ -495,6 +496,7 @@ async function toggleSearchIndex() {
 }
 </script>
 
+</main>
 <footer class="site-foot">
   <div class="container foot-grid">
     <div class="foot-brand">

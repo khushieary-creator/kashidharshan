@@ -222,17 +222,17 @@ function submitFullPkgForm2027(e) {
       <h3 style="color: #14532d; font-family: var(--font-display); margin: 0 0 8px 0; font-size: 1.45rem;">Request Custom Full Package Quote (Hotels + AC Cab Included)</h3>
       <p style="margin: 0 0 16px 0; color: #374151; font-size: 0.94rem;">Enter your dates and group size below to receive a complete day-by-day package quotation directly on WhatsApp.</p>
       <form onsubmit="return submitFullPkgForm2027(event)" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px;">
-        <input type="text" name="name" placeholder="Your Full Name" required style="padding: 10px 12px; border: 1px solid #d1d5db; border-radius: 8px; font-size: 0.95rem;">
-        <input type="tel" name="phone" placeholder="WhatsApp Number (+91...)" required style="padding: 10px 12px; border: 1px solid #d1d5db; border-radius: 8px; font-size: 0.95rem;">
-        <select name="pkg" style="padding: 10px 12px; border: 1px solid #d1d5db; border-radius: 8px; font-size: 0.95rem; background: #fff;">
+        <input type="text" name="name" placeholder="Your Full Name" required style="padding: 10px 12px; border: 1px solid #d1d5db; border-radius: 8px; font-size: 0.95rem;" aria-label="Your Full Name">
+        <input type="tel" name="phone" placeholder="WhatsApp Number (+91...)" required style="padding: 10px 12px; border: 1px solid #d1d5db; border-radius: 8px; font-size: 0.95rem;" aria-label="WhatsApp Number (+91...)">
+        <select name="pkg" style="padding: 10px 12px; border: 1px solid #d1d5db; border-radius: 8px; font-size: 0.95rem; background: #fff;" aria-label="Pkg">
           <option value="3D/2N Kashi Varanasi Tour Package (Hotel + Cab)">3D/2N Complete Kashi (Hotel + Cab)</option>
           <option value="4D/3N Kashi + Ayodhya Tour Package (Hotels + Cab)">4D/3N Kashi + Ayodhya (Hotels + Cab)</option>
           <option value="5D/4N 3-Dham Magh Mela Circuit Package">5D/4N 3-Dham Circuit (All-Inclusive)</option>
           <option value="Maha Shivratri 2027 Kashi Family Package">Maha Shivratri March 2027 Package</option>
           <option value="6D/5N Full Ramayana Circuit Package">6D/5N Ramayana Circuit (4 Cities)</option>
         </select>
-        <input type="text" name="dates" placeholder="Travel Dates (e.g. 18–22 Jan 2027)" style="padding: 10px 12px; border: 1px solid #d1d5db; border-radius: 8px; font-size: 0.95rem;">
-        <input type="text" name="guests" placeholder="No. of Adults / Kids" style="padding: 10px 12px; border: 1px solid #d1d5db; border-radius: 8px; font-size: 0.95rem;">
+        <input type="text" name="dates" placeholder="Travel Dates (e.g. 18–22 Jan 2027)" style="padding: 10px 12px; border: 1px solid #d1d5db; border-radius: 8px; font-size: 0.95rem;" aria-label="Travel Dates (e.g. 18–22 Jan 2027)">
+        <input type="text" name="guests" placeholder="No. of Adults / Kids" style="padding: 10px 12px; border: 1px solid #d1d5db; border-radius: 8px; font-size: 0.95rem;" aria-label="No. of Adults / Kids">
         <button type="submit" style="background: #16a34a; color: #fff; border: none; padding: 11px 16px; border-radius: 8px; font-weight: 700; cursor: pointer; font-size: 0.96rem;">💬 Get Full Package Quote</button>
       </form>
     </div>

@@ -197,15 +197,15 @@ function submitYatraFormToWhatsApp(e,pkg){
       <form id="yatraForm" onsubmit="return submitYatraFormToWhatsApp(event, 'New Year 2027 Kashi Ayodhya Tour')" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(180px, 1fr)); gap:12px; align-items:end;">
         <div>
           <label style="display:block; font-size:0.8rem; font-weight:700; color:#374151; margin-bottom:4px;">Devotee Name *</label>
-          <input type="text" name="name" placeholder="Full Name" required style="width:100%; padding:10px; border:1px solid #d1d5db; border-radius:6px; box-sizing:border-box;">
+          <input type="text" name="name" placeholder="Full Name" required style="width:100%; padding:10px; border:1px solid #d1d5db; border-radius:6px; box-sizing:border-box;" aria-label="Full Name">
         </div>
         <div>
           <label style="display:block; font-size:0.8rem; font-weight:700; color:#374151; margin-bottom:4px;">WhatsApp Number *</label>
-          <input type="tel" name="phone" placeholder="10-digit Mobile" required style="width:100%; padding:10px; border:1px solid #d1d5db; border-radius:6px; box-sizing:border-box;">
+          <input type="tel" name="phone" placeholder="10-digit Mobile" required style="width:100%; padding:10px; border:1px solid #d1d5db; border-radius:6px; box-sizing:border-box;" aria-label="10-digit Mobile">
         </div>
         <div>
           <label style="display:block; font-size:0.8rem; font-weight:700; color:#374151; margin-bottom:4px;">Package Option</label>
-          <select name="city" style="width:100%; padding:10px; border:1px solid #d1d5db; border-radius:6px; background:#fff; box-sizing:border-box;">
+          <select name="city" style="width:100%; padding:10px; border:1px solid #d1d5db; border-radius:6px; background:#fff; box-sizing:border-box;" aria-label="City">
             <option value="New Year 2027 Kashi Tour (3D/2N)">Varanasi New Year Special (3D/2N)</option>
             <option value="New Year 2027 Kashi & Ayodhya Yatra (4D/3N)">Kashi + Ayodhya Yatra (4D/3N)</option>
             <option value="New Year 2027 3-Dham Tour Package (5D/4N)">New Year 3-Dham Full Package (5D/4N)</option>
